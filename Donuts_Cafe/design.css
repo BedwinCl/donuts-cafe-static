@@ -1,0 +1,95 @@
+body{
+    font: 15px/1.5,  Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+    background-color: white;
+   
+} 
+.container{
+    width: 90%;
+    overflow: hidden;
+}
+header{
+    background-color: pink;
+    color:white;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    min-height: 70px;
+    border-bottom:#481f01 4px solid;
+}
+header #brand{
+    float: left;
+}
+header #brand2{
+    float: right;
+}
+
+header .highlight1{
+    color:#481f01;
+    font-weight: bold;  
+ 
+
+}
+header .highlight2{
+    color:#b46a0f;
+    font-weight: bold;
+    padding-right: 5rem;
+}
+
+header a{
+    color:white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+header li{
+    float: left;
+    display: inline;
+    padding: 0 20px 0 20px;
+    padding-top: 30px;
+    text-decoration: overline saddlebrown; 
+
+}
+#logo{
+ 
+    border-radius:50px;
+    float: left;
+    height: 80px;
+}
+#logocart {
+    float: right;
+    padding-top: 15px;
+    height: 45px;
+    
+}
+#logocart {
+    float: right;
+    padding-top: 15px;
+}
+#search{
+    margin-top: 25px;
+}
+ul{
+    margin: 0;
+    padding: 0;
+   
+}
+#box{
+    
+    margin-left: 20px; 
+}
+.row{
+    display: flex;
+}
+.collumn{
+    flex: 33.33%;
+    padding: 0 20px 0 20px;
+    
+}
+#menu{
+    border-radius: 50px;
+    height: 20rem;
+    width: 15rem;
+    
+    
+}
